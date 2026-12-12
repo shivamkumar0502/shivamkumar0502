@@ -154,7 +154,7 @@ A retail operations platform for inventory, billing, customer credit (Udhaar), s
 
 <img src="https://streak-stats.demolab.com?user=shivamkumar0502&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" width="70%" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shivamkumar0502&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" width="100%" />
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=shivamkumar0502&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" width="100%" />
 
 </div>
 
